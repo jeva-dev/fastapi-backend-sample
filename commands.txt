@@ -1,0 +1,8 @@
+Uvicorn
+uvicorn app.main:app --reload
+
+
+Alembic 
+alembic init db
+alembic revision -m "create post table"
+alembic revision --autogenerate -m "auto-vote"
